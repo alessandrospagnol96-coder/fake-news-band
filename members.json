@@ -1,0 +1,28 @@
+{
+  "items": [
+    {
+      "name": "Componente 1",
+      "role": "Voce / strumento",
+      "bio": "Inserisci qui la biografia.",
+      "photo": ""
+    },
+    {
+      "name": "Componente 2",
+      "role": "Voce / strumento",
+      "bio": "Inserisci qui la biografia.",
+      "photo": ""
+    },
+    {
+      "name": "Componente 3",
+      "role": "Voce / strumento",
+      "bio": "Inserisci qui la biografia.",
+      "photo": ""
+    },
+    {
+      "name": "Componente 4",
+      "role": "Voce / strumento",
+      "bio": "Inserisci qui la biografia.",
+      "photo": ""
+    }
+  ]
+}
