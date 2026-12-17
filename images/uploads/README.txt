@@ -1,0 +1,1 @@
+Le immagini caricate dal CMS saranno salvate qui.

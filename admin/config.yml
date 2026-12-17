@@ -1,0 +1,52 @@
+backend:
+  name: github
+  repo: alessandrospagnol96-coder/fake-news-band
+  branch: main
+  # Il login GitHub richiede un endpoint OAuth configurato su Netlify.
+  # Non inserire mai token personali in questo file.
+media_folder: "images/uploads"
+public_folder: "/images/uploads"
+collections:
+  - name: "contenuti"
+    label: "Contenuti del sito"
+    files:
+      - name: "eventi"
+        label: "Live / Eventi"
+        file: "content/events.json"
+        format: "json"
+        fields:
+          - {label: "Eventi", name: "items", widget: "list", required: false, fields: [{label: "Giorno", name: "day", widget: "string"}, {label: "Mese", name: "month", widget: "string"}, {label: "Titolo evento", name: "title", widget: "string"}, {label: "Locale", name: "venue", widget: "string"}, {label: "Città", name: "city", widget: "string"}, {label: "Orario", name: "time", widget: "string", required: false}, {label: "Stato", name: "status", widget: "string", required: false}]}
+      - name: "componenti"
+        label: "La Band"
+        file: "content/members.json"
+        format: "json"
+        fields:
+          - {label: "Componenti", name: "items", widget: "list", fields: [{label: "Nome", name: "name", widget: "string"}, {label: "Ruolo", name: "role", widget: "string"}, {label: "Biografia", name: "bio", widget: "text"}, {label: "Foto", name: "photo", widget: "image", required: false}]}
+      - name: "gallery"
+        label: "Foto Gallery"
+        file: "content/gallery.json"
+        format: "json"
+        fields:
+          - {label: "Foto", name: "items", widget: "list", fields: [{label: "Immagine", name: "image", widget: "image"}, {label: "Didascalia", name: "caption", widget: "string", required: false}]}
+      - name: "video"
+        label: "Video Promo"
+        file: "content/videos.json"
+        format: "json"
+        fields:
+          - {label: "Video", name: "items", widget: "list", fields: [{label: "Titolo", name: "title", widget: "string"}, {label: "Link YouTube / Instagram", name: "url", widget: "string"}, {label: "Descrizione", name: "description", widget: "text", required: false}]}
+      - name: "merch"
+        label: "Merchandising"
+        file: "content/products.json"
+        format: "json"
+        fields:
+          - {label: "Prodotti", name: "items", widget: "list", fields: [{label: "Nome", name: "name", widget: "string"}, {label: "Descrizione", name: "description", widget: "string"}, {label: "Prezzo", name: "price", widget: "string"}, {label: "Foto", name: "image", widget: "image", required: false}]}
+      - name: "impostazioni"
+        label: "Contatti e Social"
+        file: "content/settings.json"
+        format: "json"
+        fields:
+          - {label: "Email booking", name: "email", widget: "string"}
+          - {label: "Instagram URL", name: "instagram", widget: "string", required: false}
+          - {label: "Facebook URL", name: "facebook", widget: "string", required: false}
+          - {label: "TikTok URL", name: "tiktok", widget: "string", required: false}
+          - {label: "YouTube URL", name: "youtube", widget: "string", required: false}

@@ -1,0 +1,22 @@
+{
+  "items": [
+    {
+      "name": "T-shirt FAKE NEWS",
+      "description": "La classica. Mai banale.",
+      "price": "Su richiesta",
+      "image": ""
+    },
+    {
+      "name": "Pino Club",
+      "description": "Per veri pinguini da backstage.",
+      "price": "Su richiesta",
+      "image": ""
+    },
+    {
+      "name": "Poster / Gadget",
+      "description": "Un ricordo del prossimo live.",
+      "price": "Su richiesta",
+      "image": ""
+    }
+  ]
+}
